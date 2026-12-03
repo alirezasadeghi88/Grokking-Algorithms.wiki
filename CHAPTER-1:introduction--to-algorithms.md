@@ -52,3 +52,9 @@ Binary search is diferent. If the list is 100 items long, it takes at most
 7 guesses. If the list is 4 billion items, it takes at most 32 guesses. 
 Powerful, eh? Binary search runs in logarithmic time (or log time, as 
 the natives call it). 
+
+---
+
+## Big O notation
+
+- Big O notation is special notation that tells you how fast an algorithm is. 
