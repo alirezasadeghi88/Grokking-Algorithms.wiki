@@ -66,3 +66,18 @@ seconds. Big O notation lets you compare the number of operations. It
 tells you how fast the algorithm grows. his tells you the number of operations an algorithm will make. It’s 
 called Big O notation because you put a “big O” in front of the number 
 of operations (it sounds like a joke, but it’s true!).
+
+---
+
+## Some common Big O run times
+
+- Here are ive Big O run times that you’ll encounter a lot, sorted from 
+fastest to slowest:
+• O(log n), also known as log time. Example: Binary search.
+• O(n), also known as linear time. Example: Simple search.
+• O(n * log n). Example: A fast sorting algorithm, like quicksort  
+(coming up in chapter 4).
+• O(n2). Example: A slow sorting algorithm, like selection sort  
+(coming up in chapter 2).
+• O(n!). Example: A really slow algorithm, like the traveling 
+salesperson (coming up next!).
