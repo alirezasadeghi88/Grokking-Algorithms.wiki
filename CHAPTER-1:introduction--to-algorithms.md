@@ -34,3 +34,21 @@ a list of 8 elements, log 8 == 3, because 23 == 8. So for a list of 8 numbers,
 you would have to check 3 numbers at most. For a list of 1,024 elements, 
 log 1,024 = 10, because 210 == 1,024. So for a list of 1,024 numbers, you’d 
 have to check 10 numbers at most.
+
+---
+
+## Running time
+
+- Any time I talk about an algorithm, I’ll discuss its running time. 
+Generally you want to choose the most eicient algorithm—
+whether you’re trying to optimize for time or space.
+Back to binary search. How much time do you save by using 
+it? Well, the irst approach was to check each number, one by 
+one. If this is a list of 100 numbers, it takes up to 100 guesses. 
+If it’s a list of 4 billion numbers, it takes up to 4 billion guesses. So the 
+maximum number of guesses is the same as the size of the list. his is 
+called linear time.
+Binary search is diferent. If the list is 100 items long, it takes at most 
+7 guesses. If the list is 4 billion items, it takes at most 32 guesses. 
+Powerful, eh? Binary search runs in logarithmic time (or log time, as 
+the natives call it). 
