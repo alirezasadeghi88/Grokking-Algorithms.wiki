@@ -63,4 +63,6 @@ you have a list of size n. Simple search needs to check each element, so
 it will take n operations. he run time in Big O notation is O(n). Where 
 are the seconds? here are none—Big O doesn’t tell you the speed in 
 seconds. Big O notation lets you compare the number of operations. It 
-tells you how fast the algorithm grows.
+tells you how fast the algorithm grows. his tells you the number of operations an algorithm will make. It’s 
+called Big O notation because you put a “big O” in front of the number 
+of operations (it sounds like a joke, but it’s true!).
