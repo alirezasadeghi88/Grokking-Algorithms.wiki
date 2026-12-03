@@ -57,4 +57,10 @@ the natives call it).
 
 ## Big O notation
 
-- Big O notation is special notation that tells you how fast an algorithm is. 
+- Big O notation is special notation that tells you how fast an algorithm is.
+ Big O notation tells you how fast an algorithm is. For example, suppose 
+you have a list of size n. Simple search needs to check each element, so 
+it will take n operations. he run time in Big O notation is O(n). Where 
+are the seconds? here are none—Big O doesn’t tell you the speed in 
+seconds. Big O notation lets you compare the number of operations. It 
+tells you how fast the algorithm grows.
