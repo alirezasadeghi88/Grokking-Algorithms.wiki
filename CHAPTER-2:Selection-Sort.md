@@ -76,3 +76,19 @@ lists? With lists, it’s as easy as changing what the previous element
 points to But for arrays, you have to shit all the rest of the elements down.
 And if there’s no space, you might have to copy everything to a new 
 location! Lists are better if you want to insert elements into the middle. 
+
+### Deletions
+
+- What if you want to delete an element? Again, lists are better, because 
+you just need to change what the previous element points to. With 
+arrays, everything needs to be moved up when you delete an element.
+Unlike insertions, deletions will always work. Insertions can fail 
+sometimes when there’s no space let in memory. But you can always 
+delete an element.It’s worth mentioning that insertions and deletions are O(1) time only 
+if you can instantly access the element to be deleted. It’s a common 
+practice to keep track of the irst and last items in a linked list, so it 
+would take only O(1) time to delete those.
+
+---
+
+## Selection sort
