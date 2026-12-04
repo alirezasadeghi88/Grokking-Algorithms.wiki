@@ -37,4 +37,18 @@ workaround, but you should be aware of a couple of downsides:
 Each item stores the address of the next item in the list. A bunch of 
 random memory addresses are linked together.Adding an item 
 to a linked list is easy: you stick it anywhere in memory and store the 
-address with the previous item.With linked lists, you never have to move your items.
+address with the previous item.With linked lists, you never have to move your items
+. Suppose you want to read the last 
+item in a linked list. You can’t just read it, because you don’t know what 
+address it’s at. Instead, you have to go to item #1 to get the address for  
+item #2. hen you have to go to item #2 to get the address for item #3. 
+And so on, until you get to the last item. Linked lists are great if you’re 
+going to read all the items one at a time: you can read one item, follow 
+the address to the next item, and so on. But if you’re going to keep 
+jumping around, linked lists are terrible.
+
+### Arrays list
+
+- You know the address for every item in your array. Arrays are great if you want to read 
+random elements, because you can look up any element in your array 
+instantly.
