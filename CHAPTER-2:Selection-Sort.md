@@ -66,3 +66,13 @@ so programmers have stuck with it. Almost every programming
 language you use will number array elements starting at 0. You’ll  
 soon get used to it.he position of an element is called its index. So instead of saying, “20 is 
 at position 1,” the correct terminology is, “20 is at index 1.”
+
+### Inserting into the middle of a list
+
+- Earlier, you were adding things to the end of the list.
+Now you want to add them in the order in which they should  
+be done.What’s better if you want to insert elements in the middle: arrays or 
+lists? With lists, it’s as easy as changing what the previous element 
+points to But for arrays, you have to shit all the rest of the elements down.
+And if there’s no space, you might have to copy everything to a new 
+location! Lists are better if you want to insert elements into the middle. 
