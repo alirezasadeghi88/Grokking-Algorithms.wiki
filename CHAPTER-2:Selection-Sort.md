@@ -92,3 +92,7 @@ would take only O(1) time to delete those.
 ---
 
 ## Selection sort
+
+- Let’s put on our computer science hats and see how long this will take to 
+run. Remember that O(n) time means you touch every element in a list 
+once.
