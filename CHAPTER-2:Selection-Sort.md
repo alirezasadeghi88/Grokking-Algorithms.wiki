@@ -14,7 +14,6 @@ do so: arrays and lists.
 
 ## Arrays and linked lists
 
-### Arrays 
  - Sometimes you need to store a list of elements in memory.
 If you’re out of space and need to move to a 
 new spot in memory every time, adding a new item will be really slow. 
@@ -31,3 +30,11 @@ workaround, but you should be aware of a couple of downsides:
     move anyway.
     So it’s a good workaround, but it’s not a perfect solution. Linked lists 
     solve this problem of adding items. 
+
+### linked list
+
+- With linked lists, your items can be anywhere in memory.
+Each item stores the address of the next item in the list. A bunch of 
+random memory addresses are linked together.Adding an item 
+to a linked list is easy: you stick it anywhere in memory and store the 
+address with the previous item.With linked lists, you never have to move your items.
