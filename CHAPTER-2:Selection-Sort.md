@@ -57,7 +57,9 @@ instantly.
 
 - he elements in an array are numbered. his numbering starts from 0, 
 not 1
+
 <img width="138" height="63" alt="image" src="https://github.com/user-attachments/assets/298d3a43-6cb9-45be-beb3-c3771e72f17b" />
+
 And 10 is at position 0. his usually throws new programmers for a 
 spin. Starting at 0 makes all kinds of array-based code easier to write,  
 so programmers have stuck with it. Almost every programming 
