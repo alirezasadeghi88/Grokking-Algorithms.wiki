@@ -23,11 +23,11 @@ list, you can ask the computer for 10 slots, just in case. hen you can
 add 10 items to your task list without having to move. his is a good 
 workaround, but you should be aware of a couple of downsides:
 
- • You may not need the extra slots that you asked for, and then that 
- memory will be wasted. You aren’t using it, but no one else can use  
- it either.
+    • You may not need the extra slots that you asked for, and then that 
+    memory will be wasted. You aren’t using it, but no one else can use  
+    it either.
 
- • You may add more than 10 items to your task list and have to  
- move anyway.
- So it’s a good workaround, but it’s not a perfect solution. Linked lists 
- solve this problem of adding items. 
+    • You may add more than 10 items to your task list and have to  
+    move anyway.
+    So it’s a good workaround, but it’s not a perfect solution. Linked lists 
+    solve this problem of adding items. 
